@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="styles.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discord Chat</title>
+  </head>
+  <body>
+    <!-- LOGIN -->
+    <div id="login">
+      <div class="login-card">
+        <div class="logo">ZEGO<span>CHAT</span></div>
+        <div class="logo-sub">In-app Chat · ZIM SDK</div>
+
+        <label class="label">Pick a user</label>
+        <div class="quick-pick" id="pick"></div>
+
+        <label class="label">Or enter your name</label>
+        <input class="inp" id="name-inp" placeholder="Display name..." />
+
+        <button class="btn" id="join-btn">Enter Chat →</button>
+      </div>
+    </div>
+
+    <!-- APP -->
+    <div id="app">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <div class="sb-head">
+          <div class="sb-logo">ZEGO<span>CHAT</span></div>
+        </div>
+        <div class="sb-section">Rooms</div>
+        <div id="room-list"></div>
+        <div class="self-bar">
+          <div class="self-av" id="self-av"></div>
+          <div>
+            <div class="self-name" id="self-name"></div>
+            <div class="self-id" id="self-id"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chat -->
+      <div class="chat">
+        <div class="chat-head" id="chat-head">
+          <div
+            class="no-room"
+            style="flex-direction: row; gap: 8px; flex: unset"
+          >
+            <span style="opacity: 0.3">←</span>
+            <span style="font-size: 12px; color: var(--text3)"
+              >Select a room to get started</span
+            >
+          </div>
+        </div>
+        <div class="msgs" id="msgs">
+          <div class="no-room">
+            <div>No room selected</div>
+          </div>
+        </div>
+        <div class="input-bar" id="input-bar" style="display: none">
+          <textarea
+            class="msg-inp"
+            id="msg-inp"
+            placeholder="Send a message..."
+            rows="1"
+          ></textarea>
+          <button class="send-btn" id="send-btn">
+            <svg viewBox="0 0 24 24">
+              <path d="M2 21l21-9L2 3v7l15 2-15 2z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Members -->
+      <div class="members">
+        <div class="members-head">Online Members</div>
+        <div class="members-list" id="members-list">
+          <div class="members-empty">Join a room to see who's online</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
